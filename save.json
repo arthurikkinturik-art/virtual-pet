@@ -1,0 +1,30 @@
+{
+    "happiness": 79,
+    "satiety": 47,
+    "health": 88,
+    "money": 126,
+    "coins_per_second": 1,
+    "clothes": [
+        {
+            "name": "Синяя футболка",
+            "price": 10,
+            "image": "images/items/blue t-shirt.png",
+            "is_using": true,
+            "is_bought": true
+        },
+        {
+            "name": "Ботинки",
+            "price": 50,
+            "image": "images/items/boots.png",
+            "is_using": true,
+            "is_bought": true
+        },
+        {
+            "name": "Шляпа",
+            "price": 50,
+            "image": "images/items/hat.png",
+            "is_using": true,
+            "is_bought": true
+        }
+    ]
+}
